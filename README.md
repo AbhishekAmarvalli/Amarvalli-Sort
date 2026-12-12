@@ -336,3 +336,7 @@ animates the algorithm bar-by-bar:
 - Color key: blue = `sptr`, teal = `eptr`, amber = `minptr`, green = placed.
 
 Open it directly in any browser — no build step or server required.
+
+## License
+
+MIT - see [LICENSE](./LICENSE).
